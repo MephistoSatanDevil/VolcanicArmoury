@@ -40,6 +40,11 @@ LANGUAGE
 	~VolcanicArmoury/lang/english/setup.tra~
 
 LANGUAGE 
+	~Simplified Chinese~
+	~schinese~
+	~VolcanicArmoury/lang/schinese/setup.tra~
+
+LANGUAGE
 	~French (by Le Marquis)~
 	~french~
 	~VolcanicArmoury/lang/french/setup.tra~
